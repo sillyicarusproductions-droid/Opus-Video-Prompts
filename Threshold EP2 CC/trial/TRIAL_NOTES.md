@@ -26,3 +26,8 @@ The portal door now has a **coil box bolted to the door**: a dark steel enclosur
 On the cavern side the oak door is **embedded flush in a rough basalt rock wall**. Its knob and deadbolt are on the left. Beside them a hinged steel hasp latch swings over a stainless U-shaped loop (pad-eye plate) bolted into the frame, and the padlock goes through that loop. `REF_PadEye_Plate.png` is now attached to S19, S20, S28 and S37–S40. The S28 trial still shows a free-standing door, so it needs redoing.
 
 The blend links `REF_Door_And_Workshop.png` and `REF_Tether_Rope_Carabiner_PadEye.png` on the author's PC, but neither file is packed in the .blend. Upload them to `references/` to attach them as well.
+
+## Full stills pass (53 shots, Nano Banana 3 on WaveSpeed)
+All 53 keyframes generated at 2K, saved as 1920x1080 JPG in `keyframes/`; source URLs in `pipeline/still_results.tsv`.
+Cost about $3.90 (balance 17.95 -> 14.05, includes two failed calls from mistyped reference links, re-run).
+Flags to review before video: S11 (notebook rendered as a smartphone), S09 (fluorescent tubes instead of warm tungsten), S10/S12/S47A/S48 (chest-gear placeholder turned into a bulky steel rig), S13 (power lever reads as a plain latch), S27/S35 (cavern door looks like dark metal rather than oak).

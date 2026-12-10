@@ -18,3 +18,6 @@
 - Upload every input through `create_upload`. Outputs come back on `d2h7xmz5gqybh9.cloudfront.net`, which is allowed in the `opus-video-prompts` environment.
 - Name the role of each attached image in the prompt (image 1 = layout, image 2 = character sheet, ...). Without that, the model blends them.
 - Say "the placeholder blockout shapes are to be replaced" in the prompt. Previs placeholders, such as the chest-gear box in S02, otherwise leak into the frame.
+
+## Door design change (after the trial)
+The portal door now has a **coil box bolted to the door**: a dark steel enclosure, with copper windings visible through its vents. It no longer has coils wrapped around the frame. When the switch is thrown (S14), a thin cold-blue glow appears in the gap between door and frame, runs around the edge, then vanishes. The S02 trial still shows the old wrapped-coil door, so redo it in the full run.

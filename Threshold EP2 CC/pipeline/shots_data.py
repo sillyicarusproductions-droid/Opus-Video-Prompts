@@ -36,8 +36,8 @@ PADLOCK = "heavy brass-and-steel padlock"
 # ----------------------------------------------------------------- environments
 WORKSHOP = ("Miles' garage workshop at night: corrugated galvanised tin walls, bare concrete floor, warm tungsten practical bulbs and a hanging "
             "overhead bulb giving amber pools of light with deep shadows, pegboard with tools, steel drawer cabinet, cardboard boxes and crates, "
-            "a corkboard with pinned prints of alien skies and handwritten notes, coiled cables, a workbench with a desk lamp "
-            "and an old laptop; at the far wall the portal door: a plain oak interior door with a homemade coil box bolted to its face - a dark steel enclosure with a perforated cover, copper coil windings visible through the vents, cables running to a heavy wall switch; when it is off, nothing glows; "
+            "a corkboard with pinned prints of alien skies and handwritten notes on the right wall, coiled cables, a small side table with an old laptop beside the door; "
+            "along the left wall (usually out of view) a long wooden workbench with a desk lamp, a pegboard of tools and shelves of paint cans; at the far wall the portal door: a plain oak interior door fitted with homemade coil boxes attached to its frame - small dark steel enclosures on both jambs and at the top corners, with analog meter faces and little green indicator LEDs, copper windings inside, a cable running down the left jamb to a heavy wall switch; when it is off, nothing glows; "
             "a stainless pad-eye plate bolted to the left door jamb anchors the orange tether rope with a black carabiner; "
             "a black prosumer camcorder on a tripod faces the door")
 CAVERN = ("vast crystal cavern on the other side of the door: dark basalt rock dome, glassy black floor dusted with grit, "
@@ -72,11 +72,11 @@ def s(shot, look, env, action, still, line="", sfx="", refs=(R_MILES,)):
 W, C = "workshop", "cavern"
 SHOTS = [
  # ---------------------------------------------------------------- SCENE 1  WORKSHOP
- s("S01", "selfie", W, "Selfie cam sweeps across the dark workshop - corkboard, cabinet, the door with the coil box bolted to it - and lands on Miles' face.",
+ s("S01", "selfie", W, "Selfie cam sweeps across the dark workshop - corkboard, cabinet, the door with its coil boxes - and lands on Miles' face.",
    "ultra-wide view of the tin-walled workshop at night, corkboard with alien-sky prints on the right, the edge of Miles' face entering frame",
    sfx="electrical hum, night ambience"),
  s("S02", "selfie", W, "Miles talks to the selfie cam, log-entry style, half-smile, a little tired, the portal door behind him.",
-   "medium close-up selfie of Miles, goggles on forehead, the oak door with its coil box over his shoulder",
+   "medium close-up selfie of Miles, goggles on forehead, the oak door with its coil boxes over his shoulder",
    line="MILES: Okay. Log entry... whatever number this is. If you're wa[tching this...]  (full line needed)"),
  s("S03", "chest", W, "POV: his hands set the camcorder onto the tripod and aim it at the door, then the view lifts to the door.",
    "first-person view of his two hands seating a black camcorder on a tripod head, the oak door ahead",
@@ -109,8 +109,8 @@ SHOTS = [
  s("S13", "chest", W, "POV: his hand throws a heavy knife-switch lever beside the door.",
    "close first-person view of his hand on a big industrial power lever on the tin wall by the door",
    sfx="heavy switch clunk"),
- s("S14", "chest", W, "POV: the coil box on the door hums to life; a thin line of cold blue light flares in the gap between the door and its frame, traces all the way around the edge, then fades out and vanishes, leaving the door looking ordinary again.",
-   "first-person view of the closed oak door with the coil box bolted to it, a thin line of blue light glowing in the gap between door and frame",
+ s("S14", "chest", W, "POV: the coil boxes on the door frame hum to life, their meter needles jump; a thin line of cold blue light flares in the gap between the door and its frame, traces all the way around the edge, then fades out and vanishes, leaving the door looking ordinary again.",
+   "first-person view of the closed oak door with the coil boxes on its frame, a thin line of blue light glowing in the gap between door and frame",
    sfx="rising electric whine"),
  s("S15", "tripod", W, "Tripod wide: Miles opens the door inward - impossible blue crystal light floods the workshop - and steps through, rope trailing.",
    "locked wide of the workshop from behind the camcorder, Miles at the door with his hand on the knob, orange rope from jamb to hip",
@@ -234,9 +234,9 @@ LINES = {
  "S47A": "MILES: -currently unconfirmed if related. Recommend better boots. Recommend a helmet. Recommend-",
 }
 LIGHT = {
- "S01": "warm tungsten practicals, the coil box dark and quiet", "S02": "warm tungsten key on his face",
+ "S01": "warm tungsten practicals, the coil boxes quiet", "S02": "warm tungsten key on his face",
  "S03": "warm tungsten practicals", "S04": "warm overhead bulb", "S05": "warm tungsten practicals",
- "S06": "warm tungsten practicals", "S07": "the coil box on the door rim-lit behind him, warm practicals",
+ "S06": "warm tungsten practicals", "S07": "the coil boxes on the door frame rim-lit behind him, warm practicals",
  "S08": "warm tungsten practicals", "S09": "warm tungsten practicals", "S10": "warm tungsten practicals",
  "S11": "warm tungsten practicals", "S12": "warm tungsten practicals", "S13": "warm tungsten practicals",
  "S14": "a brief cold blue glow in the gap between door and frame over the warm practicals, then gone",
@@ -254,7 +254,7 @@ LIGHT = {
  "S33": "haze rising, unstable light", "S34": "haze thickening, visibility dropping", "S35": "diffused, low visibility",
  "S36": "warm tungsten; no glow at the door, only dust puffing from its edges", "S37": "warm garage glow leaking around the door edges through dust",
  "S38": "diffused, low visibility", "S39": "diffused, low visibility", "S40": "diffused, low visibility",
- "S41": "warm light ahead, dust behind", "S42": "warm tungsten, the coil box dark", "S43": "warm tungsten practicals",
+ "S41": "warm light ahead, dust behind", "S42": "warm tungsten, the coil boxes quiet", "S43": "warm tungsten practicals",
 }
 for sh in SHOTS:
     if sh["shot"] in LINES: sh["line"] = LINES[sh["shot"]]

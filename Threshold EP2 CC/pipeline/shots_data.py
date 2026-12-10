@@ -34,8 +34,8 @@ ROPE = "bright orange kernmantle climbing rope with a tan diamond weave, yellow 
 PADLOCK = "heavy brass-and-steel padlock"
 
 # ----------------------------------------------------------------- environments
-WORKSHOP = ("Miles' garage workshop at night: corrugated galvanised tin walls, bare concrete floor, two buzzing fluorescent tube "
-            "fixtures giving cool greenish-white top light, pegboard with tools, steel drawer cabinet, cardboard boxes and crates, "
+WORKSHOP = ("Miles' garage workshop at night: corrugated galvanised tin walls, bare concrete floor, warm tungsten practical bulbs and a hanging "
+            "overhead bulb giving amber pools of light with deep shadows, pegboard with tools, steel drawer cabinet, cardboard boxes and crates, "
             "a corkboard with pinned prints of alien skies and handwritten notes, coiled cables, a workbench with a desk lamp "
             "and an old laptop; at the far wall a plain oak interior door wrapped in a coil apparatus (the portal door); "
             "a stainless pad-eye plate bolted to the left door jamb anchors the orange tether rope with a black carabiner; "
@@ -51,7 +51,7 @@ CAM = {
                "handheld arm-length wobble, auto-exposure breathing, slightly crushed shadows, natural sensor noise"),
     "chest":  ("shot on a chest-mounted action camera, first-person POV from sternum height: 14 mm ultra-wide, mild barrel distortion, "
                "his own hands and forearms entering frame from the bottom, body-motion bob with each step, rolling-shutter wobble on fast moves"),
-    "tripod": ("shot on a locked-off prosumer camcorder on a tripod: 30 mm equivalent, Rec.709 video look, slight edge sharpening, "
+    "tripod": ("shot on a locked-off prosumer camcorder on a tripod: 30 mm equivalent, softer consumer-video image with light noise, Rec.709, slight edge sharpening, "
                "fixed exposure, deep focus, static frame"),
     "offrig": ("cinematic film camera, large-format sensor, shallow depth of field, gentle film grain, anamorphic-free spherical lens"),
 }
@@ -74,7 +74,7 @@ SHOTS = [
  # ---------------------------------------------------------------- SCENE 1  WORKSHOP
  s("S01", "selfie", W, "Selfie cam sweeps across the dark workshop - corkboard, cabinet, the coil-wrapped door - and lands on Miles' face.",
    "ultra-wide view of the tin-walled workshop at night, corkboard with alien-sky prints on the right, the edge of Miles' face entering frame",
-   sfx="electrical hum, night ambience, fluorescent buzz"),
+   sfx="electrical hum, night ambience"),
  s("S02", "selfie", W, "Miles talks to the selfie cam, log-entry style, half-smile, a little tired, the portal door behind him.",
    "medium close-up selfie of Miles, goggles on forehead, the coil-wrapped door over his shoulder",
    line="MILES: Okay. Log entry... whatever number this is. If you're wa[tching this...]  (full line needed)"),
@@ -189,7 +189,7 @@ SHOTS = [
    "tilted close-up from a dangling camera, Miles' strained face pressed near the door",
    sfx="lock pops"),
  s("S41", "chest", C, "POV: he shoves through the door back into the workshop light.",
-   "first-person view, the door swinging open onto the fluorescent-lit workshop"),
+   "first-person view, the door swinging open onto the warm tungsten-lit workshop"),
  s("S42", "tripod", W, "Tripod WS: Miles bursts in, slams the door, throws the deadbolt; dust puffs in after him.",
    "locked wide of the workshop, the door flying open, dust and blue light behind Miles",
    sfx="door slam, deadbolt", refs=(R_MILES, R_ROPE)),
@@ -218,3 +218,64 @@ SHOTS = [
    "macro close-up of a denim front pocket, the baby creature's big glossy eyes peeking over the edge",
    sfx="tiny click-chirp; smash cut to black", refs=(R_BABY, R_MILES)),
 ]
+
+
+# ----------------------------------------------------------------- V3 script / V5 shot-list pass
+# Full dialogue (Threshold_Episode_2_Tether_V3.docx) and per-shot lighting (V5 shot list, "Lighting / Color").
+LINES = {
+ "S02": "MILES: Okay. Log entry... whatever number this is. If you're watching this and I didn't come back - first of all, rude. Second-",
+ "S03": "MILES (O.S.): -second, it's the rope. Always follow the rope.",
+ "S07": "MILES: Doesn't matter what's on the other side. Doesn't matter if the world resets or the door moves or I get turned around in the dark. I follow this back to here. Every time.",
+ "S08": "MILES: And this - this is new. Last time, I didn't exactly check if anything could just... let itself in while I was gone. Not happening again.",
+ "S10": "MILES: There's a bracket on the far side of the door. Soon as I'm through, it gets locked behind me. Nobody follows me home.",
+ "S25": "MILES: Bioluminescent, reactive to touch, structure's almost - geometric? Like it's growing in patterns, not random-",
+ "S44": "MILES: It worked. The rope worked. The lock worked. My hands, however, did not want to cooperate.",
+ "S46": "MILES: Log entry. Tether system: functional. Lock system: functional, assuming I ever stop shaking long enough to use a key properly. Crystal world: gorgeous, also trying to kill me-",
+ "S47A": "MILES: -currently unconfirmed if related. Recommend better boots. Recommend a helmet. Recommend-",
+}
+LIGHT = {
+ "S01": "warm tungsten practicals, coils dormant", "S02": "warm tungsten key on his face",
+ "S03": "warm tungsten practicals", "S04": "warm overhead bulb", "S05": "warm tungsten practicals",
+ "S06": "warm tungsten practicals", "S07": "coil hardware rim-lit behind him, warm practicals",
+ "S08": "warm tungsten practicals", "S09": "warm tungsten practicals", "S10": "warm tungsten practicals",
+ "S11": "warm tungsten practicals", "S12": "warm tungsten practicals", "S13": "warm tungsten practicals",
+ "S14": "cold blue coil light flooding over the warm practicals, lens flare",
+ "S15": "hard blue-violet backlight pouring from the open portal, Miles in silhouette",
+ "S16": "deep blue and violet crystal glow, volumetric haze, luminous motes", "S17": "crystal glow, haze, motes",
+ "S18": "warm garage in the foreground, cool blue-violet cavern beyond the doorway",
+ "S19": "crystal glow glinting on steel and brass", "S20": "blue-violet crystal glow on his face, haze",
+ "S21": "the crystal brightens under his hand, lifting cyan light onto Miles", "S22": "light blooming from inside the crystal at the contact point",
+ "S23": "bright crystal key light on his face", "S24": "crystal glow on the paper",
+ "S25": "blue-violet crystal glow, haze", "S26": "the light drops sharply as the nearby crystals go dark",
+ "S27": "low key, dimmed crystals, drifting dust", "S28": "creature mostly silhouette, edge-lit by crystal glow",
+ "S29": "edge light only", "S29A": "low key, dimmed crystals, the baby's shoulder nubs glowing faint cyan",
+ "S29B": "crystal glow raking across denim, the baby's crystal nubs glowing faint cyan",
+ "S30": "low key, dimmed crystals", "S31": "dust catching the crystal light", "S32": "dust catching the crystal light",
+ "S33": "haze rising, unstable light", "S34": "haze thickening, visibility dropping", "S35": "diffused, low visibility",
+ "S36": "warm tungsten, blue glow leaking at the door edges", "S37": "warm garage glow leaking around the door edges through dust",
+ "S38": "diffused, low visibility", "S39": "diffused, low visibility", "S40": "diffused, low visibility",
+ "S41": "warm light ahead, dust behind", "S42": "warm tungsten, coil glow fading", "S43": "warm tungsten practicals",
+}
+for sh in SHOTS:
+    if sh["shot"] in LINES: sh["line"] = LINES[sh["shot"]]
+    sh["light"] = LIGHT.get(sh["shot"], "warm tungsten practicals")
+_patch = {
+ "S04": ("POV looking down: hands pull the orange rope coil out of the olive duffel on the floor, the padlock on its cord swinging.", None),
+ "S17": (None, None),
+ "S24": ("POV down: crouched, notebook on his knee, pencil sketching fast - crystal shapes, an arrow, a scribbled measurement.", None),
+ "S28": ("135 mm through a cluster of crystals: a tall bipedal insect creature, mostly silhouette, watches Miles, who is small in the distance and unaware; slow rack focus to the creature.", None),
+ "S29": ("Creature detail: compound eye and mandible partly hidden behind a crystal, antenna twitch.", None),
+ "S29A": ("Low frame from the stick still wedged in the crystals: in the soft foreground at the bottom edge the tiny baby creature scuttles out from between crystals toward Miles, who sits turned away looking around the dark cavern; it glances into the lens, then goes to him as he stands.", None),
+ "S29B": ("Floor-level macro: the baby climbs the side of Miles' boot and jeans and slips headfirst into his front jeans pocket, antennae disappearing last; slow tilt up with the climb. Miles never notices.", None),
+ "S39": ("POV close: shaking hands, the key scrapes around the keyhole, misses, then finds it. Hold the tension.", None),
+ "S44": ("Tripod: chest heaving, he drops the rope and the open padlock and slides down the door to the floor; a beat, then half-relief, half-disbelief laughter, and he talks to the camcorder from the floor.", None),
+ "S46": ("Tripod: he scrambles up, grabs the notebook and writes fast while talking.", None),
+ "S48": ("Tripod MS: he stops writing, looks at the door, then down at the rope and unlocked padlock coiled together on the floor, notepad in hand.", None),
+ "S50": ("50 mm from behind the camcorder: quieter, genuinely thrilled, he looks back from the door to the lens and steps in, grinning.", None),
+ "S51": ("Tripod CU: he grins, his hand reaches in and grabs the camcorder off the tripod - the image lurches - click - off.", None),
+ "S52": ("Hip-height macro, slow handheld drift with his walk in the quiet garage: two short curled antennae poke out of his front jeans pocket, then the baby's round violet head and huge dark eyes peek over the edge, shoulder nubs glowing faint cyan; it looks around the garage, chirps, and ducks back down. SMASH CUT TO BLACK.", None),
+}
+for sh in SHOTS:
+    a, st = _patch.get(sh["shot"], (None, None))
+    if a: sh["action"] = a
+    if st: sh["still"] = st

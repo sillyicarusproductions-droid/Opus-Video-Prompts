@@ -38,6 +38,11 @@ The clip minimum is 4 s, so generating all shots totals about **252 s** of video
 | Video at 1080p (~$1.04/s) | ~$262 |
 | Retakes (budget +30–50 %) | +$35–130 |
 
+## Sources
+- `docs/Threshold_Episode_2_Tether_V3.docx` (script, plain-text copy in `docs/script_V3.txt`) supplies the full dialogue.
+- `docs/Threshold_Ep_2_Tether_V5_Shot_List.xlsx` supplies the per-shot lighting and camera notes.
+- The previs blend's review pass 1 (Dec 9) supplies the shot structure. It is newer than V5: S45 is merged into S44, S47 is split into S47A (tripod CU) and S47B (notepad insert), S49 is cut, S50 is shot from behind the camcorder, S35 is a chest cam shot, S22 is a selfie CU and S17 is voice only.
+- The rope is **orange** to match your reference images and the blend's rope material. The script says safety-yellow paracord.
+
 ## Open items
-- **Full dialogue.** The previs markers shorten these lines: S02, S07, S08, S10, S25, S44, S46, S47A. Their prompts are marked "(full line needed)".
-- **Camcorder OSD.** Should a REC dot or timecode overlay appear on the tripod shots? It can be added in post.
+- **Camcorder OSD.** Should a REC dot or timecode appear on the tripod shots? The V5 sheet marks it optional. If wanted, it goes in during post.

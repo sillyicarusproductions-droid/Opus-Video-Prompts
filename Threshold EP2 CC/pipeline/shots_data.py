@@ -43,7 +43,7 @@ WORKSHOP = ("Miles' garage workshop at night: corrugated galvanised tin walls, b
 CAVERN = ("vast crystal cavern on the other side of the door: dark basalt rock dome, glassy black floor dusted with grit, "
           "forests of bioluminescent crystal clusters in cyan-tipped (#7FD6EA), deep blue, indigo and violet, "
           "slowly drifting glowing spore motes, low volumetric haze catching the crystal light, "
-          "the oak door standing alone in a rough rock wall behind him with a brass hasp on its cavern face")
+          "the way home: the same oak door embedded flush in a rough, jagged basalt rock wall - no house, no wall around it, just the door set into raw stone; its cavern face shows the knob and deadbolt on the LEFT and, beside them, a hinged steel hasp latch that swings over a stainless steel U-shaped loop (pad-eye plate) bolted into the rock-side frame; the padlock goes through that metal loop")
 
 # ----------------------------------------------------------------- camera looks
 CAM = {
@@ -125,8 +125,8 @@ SHOTS = [
  s("S18", "tripod", W, "Tripod from the workshop through the open door: Miles in the cavern turns back and pulls the door shut; the cavern light disappears.",
    "locked wide from the workshop through the open doorway, crystal-lit cavern beyond, Miles turning back toward the door",
    refs=(R_MILES, R_ROPE)),
- s("S19", "chest", C, "POV: he hooks the padlock through the brass hasp on the cavern face of the door and snaps it shut.",
-   "close first-person view of the oak door's cavern face, brass hasp, his hands closing a padlock",
+ s("S19", "chest", C, "POV: he swings the steel hasp latch over the metal loop on the frame, hooks the padlock through the loop and snaps it shut; the hasp is clearly readable.",
+   "close first-person view of the oak door set into the rock wall, the steel hasp latch closed over a stainless U-shaped metal loop, his hands closing a padlock through the loop",
    sfx="crisp metallic padlock snap"),
  s("S20", "selfie", C, "MCU selfie: Miles pats the lock, satisfied.",
    "medium close-up selfie, Miles beside the closed door, his hand on the padlock, crystal light on his face",
@@ -179,7 +179,7 @@ SHOTS = [
    "locked wide of the empty workshop, the closed oak door, rope running under it",
    sfx="muffled rumble through the door", refs=(R_ROPE,)),
  s("S37", "chest", C, "POV: the door resolves out of the dust, padlocked.",
-   "first-person view through drifting dust, the oak door in the rock wall with a padlock on the hasp"),
+   "first-person view through drifting dust, the oak door embedded in the rough rock wall, the hasp latched over the metal loop with the padlock hanging from it"),
  s("S38", "chest", C, "POV: shaking hands fumble the key out from under his collar.",
    "looking down, trembling hands pulling a brass key on a black cord from under the flannel collar",
    line="MILES: Come on - come ON-"),
@@ -243,7 +243,7 @@ LIGHT = {
  "S15": "hard blue-violet backlight pouring from the open portal, Miles in silhouette",
  "S16": "deep blue and violet crystal glow, volumetric haze, luminous motes", "S17": "crystal glow, haze, motes",
  "S18": "warm garage in the foreground, cool blue-violet cavern beyond the doorway",
- "S19": "crystal glow glinting on steel and brass", "S20": "blue-violet crystal glow on his face, haze",
+ "S19": "crystal glow glinting on the steel hasp, loop and padlock", "S20": "blue-violet crystal glow on his face, haze",
  "S21": "the crystal brightens under his hand, lifting cyan light onto Miles", "S22": "light blooming from inside the crystal at the contact point",
  "S23": "bright crystal key light on his face", "S24": "crystal glow on the paper",
  "S25": "blue-violet crystal glow, haze", "S26": "the light drops sharply as the nearby crystals go dark",
@@ -279,3 +279,8 @@ for sh in SHOTS:
     a, st = _patch.get(sh["shot"], (None, None))
     if a: sh["action"] = a
     if st: sh["still"] = st
+
+# cavern-side door: show the hasp + metal loop (pad-eye) reference wherever the door face is seen
+for sh in SHOTS:
+    if sh["shot"] in ("S19", "S20", "S28", "S37", "S38", "S39", "S40") and R_PAD not in sh["refs"]:
+        sh["refs"].append(R_PAD)

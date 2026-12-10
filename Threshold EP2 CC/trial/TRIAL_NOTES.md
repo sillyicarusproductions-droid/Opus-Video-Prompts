@@ -21,3 +21,8 @@
 
 ## Door design change (after the trial)
 The portal door now has a **coil box bolted to the door**: a dark steel enclosure, with copper windings visible through its vents. It no longer has coils wrapped around the frame. When the switch is thrown (S14), a thin cold-blue glow appears in the gap between door and frame, runs around the edge, then vanishes. The S02 trial still shows the old wrapped-coil door, so redo it in the full run.
+
+## Cavern-side door change
+On the cavern side the oak door is **embedded flush in a rough basalt rock wall**. Its knob and deadbolt are on the left. Beside them a hinged steel hasp latch swings over a stainless U-shaped loop (pad-eye plate) bolted into the frame, and the padlock goes through that loop. `REF_PadEye_Plate.png` is now attached to S19, S20, S28 and S37–S40. The S28 trial still shows a free-standing door, so it needs redoing.
+
+The blend links `REF_Door_And_Workshop.png` and `REF_Tether_Rope_Carabiner_PadEye.png` on the author's PC, but neither file is packed in the .blend. Upload them to `references/` to attach them as well.

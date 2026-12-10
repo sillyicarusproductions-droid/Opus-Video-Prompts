@@ -1,0 +1,20 @@
+# Trial pass: S02, S16, S28 (WaveSpeed)
+
+**Cost:** $6.06 (WaveSpeed balance went from $24.02 to $17.95)
+
+| Step | Model | Settings |
+|---|---|---|
+| Keyframes | `google/nano-banana-3/edit` | previs frame + reference sheets, 2K, 16:9 |
+| Motion | `bytedance/seedance-2.5/image-to-video` | 720p, 24 fps, native audio, 8 s / 5 s / 5 s |
+
+`Threshold_EP2_trial_reel.mp4` joins the three clips in order (18 s, 1280x720).
+
+## Review
+- **S02 (selfie log):** Miles matches the character sheet and stays consistent for the full 8 s. The workshop layout follows the previs and the light is warm tungsten. The audio has speech in the line's rhythm; the exact wording still needs a listen.
+- **S16 (cavern reveal):** The scale, crystal glow and drifting motes work. The orange rope at the bottom of frame comes out as an upside-down V, like tripod legs. Fix: retake with "one single rope lying flat on the floor", or leave the rope out of this shot.
+- **S28 (creature, 135 mm):** The creature design holds, with subtle breathing and antenna motion, and Miles is small by the door. The camera drifts slightly where it should be locked off. The creature reads a little "costume-like"; asking for "wet chitin, organic micro-detail" may help.
+
+## Notes for the full run
+- Upload every input through `create_upload`. Outputs come back on `d2h7xmz5gqybh9.cloudfront.net`, which is allowed in the `opus-video-prompts` environment.
+- Name the role of each attached image in the prompt (image 1 = layout, image 2 = character sheet, ...). Without that, the model blends them.
+- Say "the placeholder blockout shapes are to be replaced" in the prompt. Previs placeholders, such as the chest-gear box in S02, otherwise leak into the frame.

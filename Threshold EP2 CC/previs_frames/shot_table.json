@@ -1,0 +1,615 @@
+[
+ {
+  "shot": "S01",
+  "title": "S01 Selfie cam WS-MCU",
+  "start": 1,
+  "end": 120,
+  "seconds": 5.0,
+  "camera": "CAM_SelfieCam_Workshop",
+  "lens": 14.0,
+  "cues": [
+   "Electrical hum, night ambience"
+  ]
+ },
+ {
+  "shot": "S02",
+  "title": "S02 Selfie cam MCU",
+  "start": 121,
+  "end": 312,
+  "seconds": 8.0,
+  "camera": "CAM_SelfieCam_Workshop",
+  "lens": 14.0,
+  "cues": [
+   "MILES: Okay. Log entry... whatever number this is. If you're wa"
+  ]
+ },
+ {
+  "shot": "S03",
+  "title": "S03 Chest cam POV",
+  "start": 313,
+  "end": 432,
+  "seconds": 5.0,
+  "camera": "CAM_ChestCam_Workshop",
+  "lens": 14.0,
+  "cues": [
+   "MILES (O.S.): -second, it's the rope. Always follow the rope."
+  ]
+ },
+ {
+  "shot": "S04",
+  "title": "S04 Chest cam POV",
+  "start": 433,
+  "end": 504,
+  "seconds": 3.0,
+  "camera": "CAM_ChestCam_Workshop",
+  "lens": 14.0,
+  "cues": []
+ },
+ {
+  "shot": "S05",
+  "title": "S05 Chest cam POV",
+  "start": 505,
+  "end": 576,
+  "seconds": 3.0,
+  "camera": "CAM_ChestCam_Workshop",
+  "lens": 14.0,
+  "cues": [
+   "SFX: carabiner snap"
+  ]
+ },
+ {
+  "shot": "S06",
+  "title": "S06 Chest cam POV",
+  "start": 577,
+  "end": 624,
+  "seconds": 2.0,
+  "camera": "CAM_ChestCam_Workshop",
+  "lens": 14.0,
+  "cues": [
+   "SFX: clip"
+  ]
+ },
+ {
+  "shot": "S07",
+  "title": "S07 Selfie cam MS",
+  "start": 625,
+  "end": 840,
+  "seconds": 9.0,
+  "camera": "CAM_SelfieCam_Workshop",
+  "lens": 14.0,
+  "cues": [
+   "MILES: Doesn't matter what's on the other side..."
+  ]
+ },
+ {
+  "shot": "S08",
+  "title": "S08 Selfie cam CU",
+  "start": 841,
+  "end": 1032,
+  "seconds": 8.0,
+  "camera": "CAM_SelfieCam_Workshop",
+  "lens": 14.0,
+  "cues": [
+   "MILES: And this - this is new..."
+  ]
+ },
+ {
+  "shot": "S09",
+  "title": "S09 Chest cam POV",
+  "start": 1033,
+  "end": 1080,
+  "seconds": 2.0,
+  "camera": "CAM_ChestCam_Workshop",
+  "lens": 14.0,
+  "cues": []
+ },
+ {
+  "shot": "S10",
+  "title": "S10 Selfie cam MCU",
+  "start": 1081,
+  "end": 1200,
+  "seconds": 5.0,
+  "camera": "CAM_SelfieCam_Workshop",
+  "lens": 14.0,
+  "cues": [
+   "MILES: There's a bracket on the far side of the door..."
+  ]
+ },
+ {
+  "shot": "S11",
+  "title": "S11 Chest cam POV",
+  "start": 1201,
+  "end": 1272,
+  "seconds": 3.0,
+  "camera": "CAM_ChestCam_Workshop",
+  "lens": 14.0,
+  "cues": []
+ },
+ {
+  "shot": "S12",
+  "title": "S12 Selfie cam MCU",
+  "start": 1273,
+  "end": 1344,
+  "seconds": 3.0,
+  "camera": "CAM_SelfieCam_Workshop",
+  "lens": 14.0,
+  "cues": [
+   "MILES: Alright. Let's go see what we got today."
+  ]
+ },
+ {
+  "shot": "S13",
+  "title": "S13 Chest cam POV",
+  "start": 1345,
+  "end": 1380,
+  "seconds": 1.5,
+  "camera": "CAM_ChestCam_Workshop",
+  "lens": 14.0,
+  "cues": [
+   "SFX: heavy switch clunk"
+  ]
+ },
+ {
+  "shot": "S14",
+  "title": "S14 Chest cam POV",
+  "start": 1381,
+  "end": 1440,
+  "seconds": 2.5,
+  "camera": "CAM_ChestCam_Workshop",
+  "lens": 14.0,
+  "cues": [
+   "SFX: rising electric whine"
+  ]
+ },
+ {
+  "shot": "S15",
+  "title": "S15 Tripod camcorder WS",
+  "start": 1441,
+  "end": 1584,
+  "seconds": 6.0,
+  "camera": "CAM_Tripod_Camcorder",
+  "lens": 30.0,
+  "cues": [
+   "SFX: latch, air-pressure shift (camcorder starts REC)"
+  ]
+ },
+ {
+  "shot": "S16",
+  "title": "S16 Chest cam POV",
+  "start": 1585,
+  "end": 1704,
+  "seconds": 5.0,
+  "camera": "CAM_ChestCam",
+  "lens": 14.0,
+  "cues": [
+   "Low tonal drone, faint crystal chimes"
+  ]
+ },
+ {
+  "shot": "S17",
+  "title": "S17 Selfie cam WS-MCU",
+  "start": 1705,
+  "end": 1824,
+  "seconds": 5.0,
+  "camera": "CAM_SelfieCam",
+  "lens": 14.0,
+  "cues": [
+   "MILES: Oh, come on. Come ON. Nobody's gonna believe this-"
+  ]
+ },
+ {
+  "shot": "S18",
+  "title": "S18 Tripod camcorder WS",
+  "start": 1825,
+  "end": 1896,
+  "seconds": 3.0,
+  "camera": "CAM_Tripod_Camcorder",
+  "lens": 30.0,
+  "cues": []
+ },
+ {
+  "shot": "S19",
+  "title": "S19 Chest cam POV",
+  "start": 1897,
+  "end": 1968,
+  "seconds": 3.0,
+  "camera": "CAM_ChestCam",
+  "lens": 14.0,
+  "cues": [
+   "SFX: crisp metallic snap (padlock)"
+  ]
+ },
+ {
+  "shot": "S20",
+  "title": "S20 Selfie cam MCU",
+  "start": 1969,
+  "end": 2040,
+  "seconds": 3.0,
+  "camera": "CAM_SelfieCam",
+  "lens": 14.0,
+  "cues": [
+   "MILES: And... locked. Nobody's walking through that behind me."
+  ]
+ },
+ {
+  "shot": "S21",
+  "title": "S21 Selfie cam MS",
+  "start": 2041,
+  "end": 2136,
+  "seconds": 4.0,
+  "camera": "CAM_SelfieCam",
+  "lens": 14.0,
+  "cues": [
+   "SFX: soft rising hum"
+  ]
+ },
+ {
+  "shot": "S22",
+  "title": "S22 Selfie cam CU",
+  "start": 2137,
+  "end": 2208,
+  "seconds": 3.0,
+  "camera": "CAM_SelfieCam",
+  "lens": 14.0,
+  "cues": []
+ },
+ {
+  "shot": "S23",
+  "title": "S23 Selfie cam CU",
+  "start": 2209,
+  "end": 2280,
+  "seconds": 3.0,
+  "camera": "CAM_SelfieCam",
+  "lens": 14.0,
+  "cues": [
+   "MILES: It's reactive. It's - okay, notes, notes-"
+  ]
+ },
+ {
+  "shot": "S24",
+  "title": "S24 Chest cam POV",
+  "start": 2281,
+  "end": 2376,
+  "seconds": 4.0,
+  "camera": "CAM_ChestCam",
+  "lens": 14.0,
+  "cues": []
+ },
+ {
+  "shot": "S25",
+  "title": "S25 Selfie cam MCU",
+  "start": 2377,
+  "end": 2520,
+  "seconds": 6.0,
+  "camera": "CAM_SelfieCam",
+  "lens": 14.0,
+  "cues": [
+   "MILES: Bioluminescent, reactive to touch..."
+  ]
+ },
+ {
+  "shot": "S26",
+  "title": "S26 Selfie cam MS",
+  "start": 2521,
+  "end": 2616,
+  "seconds": 4.0,
+  "camera": "CAM_SelfieCam",
+  "lens": 14.0,
+  "cues": [
+   "SFX: sub-bass rumble, falling grit"
+  ]
+ },
+ {
+  "shot": "S27",
+  "title": "S27 Chest cam POV",
+  "start": 2617,
+  "end": 2688,
+  "seconds": 3.0,
+  "camera": "CAM_ChestCam",
+  "lens": 14.0,
+  "cues": []
+ },
+ {
+  "shot": "S28",
+  "title": "S28 Off-rig WS",
+  "start": 2689,
+  "end": 2808,
+  "seconds": 5.0,
+  "camera": "CAM_OffRig_Creature_135",
+  "lens": 135.0,
+  "cues": [
+   "SFX: faint clicking, breath (creature)"
+  ]
+ },
+ {
+  "shot": "S29",
+  "title": "S29 Off-rig ECU",
+  "start": 2809,
+  "end": 2856,
+  "seconds": 2.0,
+  "camera": "CAM_OffRig_Creature_135",
+  "lens": 135.0,
+  "cues": []
+ },
+ {
+  "shot": "S29A",
+  "title": "S29A Selfie cam WS",
+  "start": 2857,
+  "end": 2928,
+  "seconds": 3.0,
+  "camera": "CAM_SelfieCam",
+  "lens": 14.0,
+  "cues": [
+   "SFX: tiny clicking skitter (baby)"
+  ]
+ },
+ {
+  "shot": "S29B",
+  "title": "S29B Off-rig Macro CU",
+  "start": 2929,
+  "end": 3000,
+  "seconds": 3.0,
+  "camera": "CAM_OffRig_BabyMacro",
+  "lens": 100.0,
+  "cues": [
+   "SFX: soft scratching, fabric rustle"
+  ]
+ },
+ {
+  "shot": "S30",
+  "title": "S30 Selfie cam CU",
+  "start": 3001,
+  "end": 3048,
+  "seconds": 2.0,
+  "camera": "CAM_SelfieCam",
+  "lens": 14.0,
+  "cues": [
+   "MILES: ...Okay. That's new."
+  ]
+ },
+ {
+  "shot": "S31",
+  "title": "S31 Selfie cam WS",
+  "start": 3049,
+  "end": 3096,
+  "seconds": 2.0,
+  "camera": "CAM_SelfieCam",
+  "lens": 14.0,
+  "cues": [
+   "SFX: crack, deep groan (spire)"
+  ]
+ },
+ {
+  "shot": "S32",
+  "title": "S32 Chest cam POV",
+  "start": 3097,
+  "end": 3168,
+  "seconds": 3.0,
+  "camera": "CAM_ChestCam",
+  "lens": 14.0,
+  "cues": [
+   "SFX: huge crash"
+  ]
+ },
+ {
+  "shot": "S33",
+  "title": "S33 Selfie cam MCU",
+  "start": 3169,
+  "end": 3240,
+  "seconds": 3.0,
+  "camera": "CAM_SelfieCam",
+  "lens": 14.0,
+  "cues": [
+   "MILES: Nope - nope, we're logging that as a 'later' problem-"
+  ]
+ },
+ {
+  "shot": "S34",
+  "title": "S34 Chest cam POV",
+  "start": 3241,
+  "end": 3336,
+  "seconds": 4.0,
+  "camera": "CAM_ChestCam",
+  "lens": 14.0,
+  "cues": [
+   "SFX: rope friction, heavy breathing"
+  ]
+ },
+ {
+  "shot": "S35",
+  "title": "S35 Chest cam POV",
+  "start": 3337,
+  "end": 3408,
+  "seconds": 3.0,
+  "camera": "CAM_ChestCam",
+  "lens": 14.0,
+  "cues": [
+   "SFX: debris, a grunt"
+  ]
+ },
+ {
+  "shot": "S36",
+  "title": "S36 Tripod camcorder WS",
+  "start": 3409,
+  "end": 3480,
+  "seconds": 3.0,
+  "camera": "CAM_Tripod_Camcorder",
+  "lens": 30.0,
+  "cues": [
+   "SFX: muffled rumble through the door"
+  ]
+ },
+ {
+  "shot": "S37",
+  "title": "S37 Chest cam POV",
+  "start": 3481,
+  "end": 3552,
+  "seconds": 3.0,
+  "camera": "CAM_ChestCam",
+  "lens": 14.0,
+  "cues": []
+ },
+ {
+  "shot": "S38",
+  "title": "S38 Chest cam POV",
+  "start": 3553,
+  "end": 3624,
+  "seconds": 3.0,
+  "camera": "CAM_ChestCam",
+  "lens": 14.0,
+  "cues": [
+   "MILES: Come on - come ON-"
+  ]
+ },
+ {
+  "shot": "S39",
+  "title": "S39 Chest cam POV",
+  "start": 3625,
+  "end": 3696,
+  "seconds": 3.0,
+  "camera": "CAM_ChestCam",
+  "lens": 14.0,
+  "cues": [
+   "SFX: metal scraping, key slides in"
+  ]
+ },
+ {
+  "shot": "S40",
+  "title": "S40 Selfie cam CU",
+  "start": 3697,
+  "end": 3744,
+  "seconds": 2.0,
+  "camera": "CAM_SelfieCam",
+  "lens": 14.0,
+  "cues": [
+   "SFX: lock pops"
+  ]
+ },
+ {
+  "shot": "S41",
+  "title": "S41 Chest cam POV",
+  "start": 3745,
+  "end": 3792,
+  "seconds": 2.0,
+  "camera": "CAM_ChestCam",
+  "lens": 14.0,
+  "cues": []
+ },
+ {
+  "shot": "S42",
+  "title": "S42 Tripod camcorder WS",
+  "start": 3793,
+  "end": 3888,
+  "seconds": 4.0,
+  "camera": "CAM_Tripod_Camcorder",
+  "lens": 30.0,
+  "cues": [
+   "SFX: door slam, deadbolt"
+  ]
+ },
+ {
+  "shot": "S43",
+  "title": "S43 Chest cam POV",
+  "start": 3889,
+  "end": 3912,
+  "seconds": 1.0,
+  "camera": "CAM_ChestCam_Workshop",
+  "lens": 14.0,
+  "cues": [
+   "SFX: deadbolt clack"
+  ]
+ },
+ {
+  "shot": "S44",
+  "title": "S44 Tripod camcorder WS",
+  "start": 3913,
+  "end": 4248,
+  "seconds": 14.0,
+  "camera": "CAM_Tripod_Camcorder",
+  "lens": 30.0,
+  "cues": [
+   "Heavy breathing -> laughter",
+   "MILES: It worked. The rope worked. The lock worked..."
+  ]
+ },
+ {
+  "shot": "S46",
+  "title": "S46 Tripod camcorder WS",
+  "start": 4249,
+  "end": 4488,
+  "seconds": 10.0,
+  "camera": "CAM_Tripod_Camcorder",
+  "lens": 30.0,
+  "cues": [
+   "MILES: Log entry. Tether system: functional..."
+  ]
+ },
+ {
+  "shot": "S47A",
+  "title": "S47A Tripod camcorder CU",
+  "start": 4489,
+  "end": 4548,
+  "seconds": 2.5,
+  "camera": "CAM_Tripod_Camcorder",
+  "lens": 30.0,
+  "cues": [
+   "MILES: -currently unconfirmed if related. Recommend..."
+  ]
+ },
+ {
+  "shot": "S47B",
+  "title": "S47B Chest cam POV (notepad insert)",
+  "start": 4549,
+  "end": 4608,
+  "seconds": 2.5,
+  "camera": "CAM_ChestCam_Workshop",
+  "lens": 14.0,
+  "cues": []
+ },
+ {
+  "shot": "S48",
+  "title": "S48 Tripod camcorder MS",
+  "start": 4609,
+  "end": 4728,
+  "seconds": 5.0,
+  "camera": "CAM_Tripod_Camcorder",
+  "lens": 30.0,
+  "cues": []
+ },
+ {
+  "shot": "S50",
+  "title": "S50 Off-rig MS (behind the camcorder)",
+  "start": 4729,
+  "end": 4824,
+  "seconds": 4.0,
+  "camera": "CAM_OffRig_BehindCamcorder",
+  "lens": 50.0,
+  "cues": [
+   "MILES: Recommend going back tomorrow."
+  ]
+ },
+ {
+  "shot": "S51",
+  "title": "S51 Tripod camcorder CU",
+  "start": 4825,
+  "end": 4872,
+  "seconds": 2.0,
+  "camera": "CAM_Tripod_Camcorder",
+  "lens": 30.0,
+  "cues": [
+   "SFX: click. Camcorder image cuts out."
+  ]
+ },
+ {
+  "shot": "S52",
+  "title": "S52 Off-rig Macro CU",
+  "start": 4873,
+  "end": 4968,
+  "seconds": 4.0,
+  "camera": "CAM_OffRig_PocketMacro",
+  "lens": 85.0,
+  "cues": [
+   "SFX: tiny click-chirp. SMASH CUT TO BLACK"
+  ]
+ }
+]

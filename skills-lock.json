@@ -1,0 +1,243 @@
+{
+  "skills": {
+    "marso": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "6b1757da71e345c3a7c1d558f9c5eed888106e220b1c29faa74b5c67e1f3572f",
+      "skillPath": "skills/core/marso/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-blender-asset": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "824576b27ea0763e9572427b2ab88934b89a52de249232aeca744b7ba4f3fce2",
+      "skillPath": "skills/blender/marso-blender-asset/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-blender-blockout": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "8b3fa9d4e974348fbf9b84124c3682a5fc6a5c888f01c40cc9eb8336397991ca",
+      "skillPath": "skills/blender/marso-blender-blockout/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-blender-camera": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "1371adb5eefd862a5c986881ea9ecc3557619899855ce0fa372fe30628ff0b42",
+      "skillPath": "skills/blender/marso-blender-camera/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-blender-compose": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "d3df4b68cadcccc7f1146f29a0cc949ed939c58543f51c579927e1f0a370d823",
+      "skillPath": "skills/blender/marso-blender-compose/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-blender-kit": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "0f672d1f3da420ab84544a85fb0fab227d572ebe018dd63cc758e1f8ddc3d7f8",
+      "skillPath": "skills/blender/marso-blender-kit/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-blender-place-scene": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "8872007551acd1fc4540277d2b7616652b9e2ec32119f7dc83e30ce3efbaa91c",
+      "skillPath": "skills/blender/marso-blender-place-scene/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-blender-reference": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "ebd9b562fe0380b41cd8249c1a1ddae81d285121fafe29d2272dcccc6afb0ff3",
+      "skillPath": "skills/blender/marso-blender-reference/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-blender-render": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "747e31299f6a1443ddb41a3bd59ece95c4eec7591d97eaff750208523239ccd2",
+      "skillPath": "skills/blender/marso-blender-render/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-blender-scene-assets": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "e6448f645422e78f1123ad394995c9e14cf247e152cd9c65a580946512c74758",
+      "skillPath": "skills/blender/marso-blender-scene-assets/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-blender-set-piece": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "5569062ca53a6fa7888d039e2430f42ea1adfd42c2f6bb7ff0cfaddffb980035",
+      "skillPath": "skills/blender/marso-blender-set-piece/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-blender-setup": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "965f0e37fcd9a10ff03a1de7f537b4370bc3dec809119004ed0f432bdfa073eb",
+      "skillPath": "skills/blender/marso-blender-setup/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-blender-texture": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "0b7010a90049ad0779d6f200cb45377cf7a33facd03249d6d35741bb99481050",
+      "skillPath": "skills/blender/marso-blender-texture/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-blender-to-unreal": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "d2b204da41e48f7d5fa204137196233e06f86c635bbe3cdaa394e33b933d3c05",
+      "skillPath": "skills/unreal/marso-blender-to-unreal/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-blender-uv": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "e47b7dfcc389420af4ec61b70071d05c33b7862b66fe77219eba35d6ec36d4ed",
+      "skillPath": "skills/blender/marso-blender-uv/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-dress-level": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "47cde17625498145b3a4ebc1291b74277dde7160c3c579e958e819d93f1c2d51",
+      "skillPath": "skills/workflows/marso-dress-level/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-generate": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "cda2e2807ef3d9ef89eafbb6be732058c2b15a76b948e0ee09fe2fa65712be7a",
+      "skillPath": "skills/core/marso-generate/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-image": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "a76f50c7dfea6033791d4a91094cd8dfd5eec068bd12c621298ae5e230145c2d",
+      "skillPath": "skills/core/marso-image/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-library": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "73ce886d9a9a593de5595af17678bed15d21b7c8a51fd7e515be1edf50d2ae17",
+      "skillPath": "skills/core/marso-library/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-make-asset": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "a99ac645def4ba74d958761184b5b5d8b1897089c9b942de56ca8bfe934ff707",
+      "skillPath": "skills/workflows/marso-make-asset/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-make-kit": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "20b4947c2adeb79b96c2df98a62c84721200e8c3030ca610cde7995793536b26",
+      "skillPath": "skills/workflows/marso-make-kit/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-make-realistic": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "612b391db8438154822da0a2565bbcf2e8fc17c51a9afa76ba73a3a148da0dd7",
+      "skillPath": "skills/workflows/marso-make-realistic/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-make-set-piece": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "709713466add95e2fd193a1b4f912405666d06e217671e7fbfcc2c95c5dbc50e",
+      "skillPath": "skills/workflows/marso-make-set-piece/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-scene": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "eb8618736723ec4c3ef3b1f8062fbfb89131476670900be5a654bc8658ca65b7",
+      "skillPath": "skills/core/marso-scene/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-scene-decompose": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "a24125ec75d43b044141b3ffc1ab53b09a80660d96453b8945b0fd852057c9a1",
+      "skillPath": "skills/core/marso-scene-decompose/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-scene-graph": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "a6934e105983ffcbab1374c7b9746ef1790e87a14b343d9a26710b4c894b5fbe",
+      "skillPath": "skills/core/marso-scene-graph/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-set-piece": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "39b3587fcec70b54a4f310b197c2be2f26c69e02d30ea3214b7329a2f3e5d4b3",
+      "skillPath": "skills/core/marso-set-piece/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-stage-set-piece": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "47e6dae24db1ea87e4897c4f6d35aa156ee6880a83666214409adb65b6fcfba2",
+      "skillPath": "skills/workflows/marso-stage-set-piece/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-unreal-blockout": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "01eadc8dfe6f508b5b0cb37c0a311c98a2fcf0a5d265048072079aa02a26e9af",
+      "skillPath": "skills/unreal/marso-unreal-blockout/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-unreal-level": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "0f50811f3c233f52bea88bc7e53b681892df6844aa8d2d2dcfcfa6ecb3411c6b",
+      "skillPath": "skills/unreal/marso-unreal-level/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-unreal-library": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "116e514245bcd87bf8540da5b4852867530718be300ff8fd53b6db5763a219cc",
+      "skillPath": "skills/unreal/marso-unreal-library/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-unreal-set-piece": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "39cacf4c84929eae129320ccc0de618f04fcd18207c835b5094c5dd95eec3a71",
+      "skillPath": "skills/unreal/marso-unreal-set-piece/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-unreal-setup": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "89d583d30da95f3e4f3bb30186f8b8bae41066165da357037f9d7e5aa2241880",
+      "skillPath": "skills/unreal/marso-unreal-setup/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    },
+    "marso-unreal-stage": {
+      "commit": "79494526dd17b34c5d940addedd12974e3e84d2b",
+      "computedHash": "1a53b2d6f80abe12b8f5db8de46fee7befb9f34a3533a42168baca560e961ea0",
+      "skillPath": "skills/unreal/marso-unreal-stage/SKILL.md",
+      "source": "mxr-software/marso-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

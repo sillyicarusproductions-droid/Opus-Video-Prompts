@@ -1,0 +1,20 @@
+{
+  "name": "practice-room",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 5173",
+    "bake": "node bake.js",
+    "test": "node collision.test.js && node shots.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "jpeg-js": "^0.4.4"
+  }
+}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Living Room Film</title>
+  <style>html, body { margin: 0; background: #000; }</style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./node_modules/three/build/three.module.js",
+        "three/addons/": "./node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <!-- Renders the film frame by frame for film-server.js; not meant to be watched. ?frames=1,2,3 renders only those. -->
+  <script type="module" src="./film.js"></script>
+</body>
+</html>
